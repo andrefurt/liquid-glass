@@ -1,0 +1,1 @@
+https://github.com/andrefurt/liquid-glass/releases/download/v1.1.0/andrefurt-liquid-glass-framer-1.1.0.tgz
