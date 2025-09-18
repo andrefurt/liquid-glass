@@ -1,0 +1,52 @@
+{
+  "name": "@andrefurt/liquid-glass-framer",
+  "version": "1.1.0",
+  "description": "Liquid Glass material for Framer: presets, anisotropic specular, scroll animation, CSS export with fallback.",
+  "type": "module",
+  "main": "dist/index.cjs",
+  "module": "dist/index.mjs",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "docs"
+  ],
+  "scripts": {
+    "build": "tsup src/index.ts --dts --format cjs,esm --external react,react-dom,framer,framer-motion --clean",
+    "dev": "tsup src/index.ts --dts --format cjs,esm --external react,react-dom,framer,framer-motion --watch"
+  },
+  "peerDependencies": {
+    "react": ">=18",
+    "react-dom": ">=18",
+    "framer-motion": ">=10"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "tsup": "^8.0.1",
+    "typescript": "^5.5.4"
+  },
+  "license": "MIT",
+  "repository": "",
+  "publishConfig": {
+    "access": "public"
+  },
+  "keywords": [
+    "framer",
+    "glass",
+    "blur",
+    "vibrancy",
+    "ui",
+    "material"
+  ],
+  "packageManager": "pnpm@9.15.9+sha512.68046141893c66fad01c079231128e9afb89ef87e2691d69e4d40eee228988295fd4682181bae55b58418c3a253bde65a505ec7c5f9403ece5cc3cd37dcf2531",
+  "types": "dist/index.d.ts",
+  "sideEffects": false
+}
