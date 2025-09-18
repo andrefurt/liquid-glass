@@ -1,0 +1,81 @@
+import * as react_jsx_runtime from 'react/jsx-runtime';
+import * as React from 'react';
+
+type QualityPreset = "High" | "Balanced" | "Mobile";
+type ScrollProperty = "none" | "opacity" | "scale" | "y";
+type PresetName = "Apple" | "Minimal" | "HighGloss" | "Mobile" | "FrostedAcrylic" | "SapphireCrystal" | "SmokedGorillaGlass" | "IceLens" | "SeaGlass" | "OpalescentResin" | "ARCoatedGlass" | "PolarizedWindshield";
+type LiquidGlassProps = {
+    preset?: PresetName;
+    showExportButton?: boolean;
+    opacity?: number;
+    backdropBlur?: number;
+    backdropSaturation?: number;
+    backdropContrast?: number;
+    tintColor?: string;
+    tintOpacity?: number;
+    edgeTintColor?: string;
+    edgeTintGain?: number;
+    edgeWidth?: number;
+    radius?: number;
+    borderWidth?: number;
+    borderColor?: string;
+    innerHighlight?: number;
+    innerHighlightOpacity?: number;
+    thickness?: number;
+    absorbanceColor?: string;
+    absorbanceAmount?: number;
+    grain?: number;
+    lightDirection?: number;
+    lightElevation?: number;
+    lightIntensity?: number;
+    specularStrength?: number;
+    gloss?: number;
+    envAmount?: number;
+    anisotropy?: number;
+    refraction?: number;
+    ior?: number;
+    dispersion?: number;
+    parallaxStrength?: number;
+    frost?: number;
+    frostGrain?: number;
+    distortionAmount?: number;
+    distortionScale?: number;
+    distortionSpeed?: number;
+    viscosity?: number;
+    ripple?: boolean;
+    magneticHighlight?: number;
+    idleOscillation?: boolean;
+    enableScrollAnim?: boolean;
+    scrollProperty?: ScrollProperty;
+    scrollFrom?: number;
+    scrollTo?: number;
+    scrollStartPct?: number;
+    scrollEndPct?: number;
+    scrollTransition?: "tween" | "spring";
+    scrollDurationMs?: number;
+    scrollStiffness?: number;
+    scrollDamping?: number;
+    scrollClamp?: boolean;
+    scrollOnce?: boolean;
+    springStiffness?: number;
+    springDamping?: number;
+    maxFps?: number;
+    legibilityGuard?: boolean;
+    targetContrast?: "3.0" | "4.5";
+    reduceMotion?: "auto" | "on" | "off";
+    highContrastMode?: "auto" | "on" | "off";
+    qualityPreset?: QualityPreset;
+};
+
+type CompProps = Partial<LiquidGlassProps> & {
+    children?: React.ReactNode;
+    style?: React.CSSProperties;
+};
+declare function LiquidGlass(props: CompProps): react_jsx_runtime.JSX.Element;
+
+declare const AppleLiquid: Partial<LiquidGlassProps>;
+declare const PRESETS: Record<PresetName, Partial<LiquidGlassProps>>;
+
+declare function cssFromProps(p: Partial<LiquidGlassProps>): string;
+
+export { AppleLiquid, LiquidGlass, type LiquidGlassProps, PRESETS, type PresetName, type QualityPreset, type ScrollProperty, cssFromProps };
